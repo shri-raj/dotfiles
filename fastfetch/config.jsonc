@@ -1,0 +1,61 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "auto",
+    "padding": {
+      "top": 2,
+      "left": 10,
+      "right": 40
+    }
+  },
+  "display": {
+    "separator": " ➜  ",
+    "color": {
+      "keys": "magenta"
+    },
+    "key": {
+      "width": 12 // Adjusted for icon spacing
+    },
+    "bar": {
+      "char.elapsed": "■",
+      "charRemaining": " ",
+      "width": 18
+    },
+    "percent": {
+      "type": 2 // 2 shows both the percentage number and the bar
+    }
+  },
+  "modules": [
+    { "type": "title", "color": { "user": "blue", "at": "white", "host": "blue" } },
+    { "type": "separator", "string": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" },
+
+    // --- System Group ---
+    { "type": "os", "key": "   OS", "keyColor": "blue" },
+    { "type": "kernel", "key": " KRN", "keyColor": "blue" },
+    { "type": "uptime", "key": "   UPT", "keyColor": "blue" },
+    { "type": "packages", "key": "   PKG", "keyColor": "blue" },
+    "break",
+
+    // --- Environment Group ---
+    { "type": "shell", "key": " SHL", "keyColor": "yellow" },
+    { "type": "terminal", "key": " TRM", "keyColor": "yellow" },
+    { "type": "wm", "key": " WM ", "keyColor": "yellow" },
+    { "type": "datetime", "key": "   DAT", "format": "{1}-{3}-{11}", "keyColor": "yellow" },
+    "break",
+
+    // --- Hardware Group (with Progress Bars) ---
+    { "type": "cpu", "key": "   CPU", "keyColor": "green" },
+    { "type": "gpu", "key": "   GPU", "keyColor": "green" },
+    { "type": "memory", "key": "   MEM", "keyColor": "green" },
+    { "type": "disk", "key": "   DSK", "keyColor": "green" },
+    { "type": "battery", "key": "   BAT", "keyColor": "green" },
+    "break",
+
+    // --- Networking/Extras ---
+    { "type": "localip", "key": "   NET", "keyColor": "magenta", "compact": true },
+    { "type": "weather", "key": "   WTH", "keyColor": "magenta" },
+    "break",
+
+    { "type": "colors", "symbol": "circle" }
+  ]
+}
